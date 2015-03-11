@@ -1,1 +1,1 @@
-O problema [problema](#1) necessita ser resolvido!
+O problema necessita ser resolvido!
